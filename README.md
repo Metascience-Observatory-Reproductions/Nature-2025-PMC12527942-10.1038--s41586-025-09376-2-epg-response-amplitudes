@@ -14,6 +14,10 @@ Raccuglia D., Suárez-Grimalt R., Krumm L., Ender A., Brodersen C. B., Jagannath
 [doi:10.1038/s41586-025-09376-2](https://doi.org/10.1038/s41586-025-09376-2) ·
 [Europe PMC](https://europepmc.org/article/PMC/PMC12527942).
 
+## Important
+
+Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
+
 ## Dataset
 
 The workbook `41586_2025_9376_MOESM8_ESM.xlsx` has the sheets `Fig. 5b`, `Fig. 5e`, `Fig. 5h` and `Fig. 5k`; it appears to be the article's "Source Data Fig. 5". The Data availability statement says "Source data are provided with this paper." Sheet `Fig. 5h` is titled "EPG response amplitude" and has three columns: `control` (25 values), `R5` (30) and `helicon` (27). `fig5h_epg_response_amplitudes.csv` transcribes it, with the spreadsheet row number.
@@ -172,7 +176,3 @@ cd rngdetect_replay_kit && python replay.py
 ```
 
 **Funding stated** (Acknowledgements). "This project was funded by the Deutsche Forschungsgemeinschaft (DFG; German Research Foundation) under Germany’s Excellence Strategy–EXC-2049–390688087 and the Emmy Noether Programme (282979116) to D.O., as well as TP A07, B01 and C02 of SFB1315 (327654276) to D.O., R.K. and Y.W. D.O. was further supported by FOR 2705 (365082554) and TRR265 (402170461). This project was funded by the European Research Council grant ‘SimpleMinds’ (101088502) to D.O. D.R. was supported by the DFG grant 462539941. R.S.-G. and L.K. were supported by an Einstein Center for Neurosciences Berlin PhD fellowship. S.R.J. was supported by the DFG grant 467545627, and N.P.P. was supported by the DFG grant 524555192."
-
-## Important
-
-Findings discussed in this README file are presented for informational purposes only. Nothing shown or expressed is intended to be an accusation of misconduct against any party, nor should be used in place of an independent investigation by responsible authorities. We believe the material included here is accurate; however, this material has not been independently verified, audited, or tested. We cannot and do not guarantee that it is error-free. Everything here is based on publicly available information, which may be incomplete or in error. Additional information, such as raw data or clarification by the authors, could affect the information presented and any concerns expressed. So far as we know, none of the authors involved in the production of this material have any financial conflicts of interest with the research or researchers discussed.
